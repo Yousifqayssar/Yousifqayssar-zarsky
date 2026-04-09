@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642609954468",
+    "project_id": "device-streaming-b35c3702",
+    "storage_bucket": "device-streaming-b35c3702.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642609954468:android:c128687840465738f77031",
+        "android_client_info": {
+          "package_name": "com.skyzar.zar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1wsxb0splnTcIc1u5qCjsHCam-29ytXA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
